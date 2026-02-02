@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tenant Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Landing Page Specific Overrides */
+        body {
+            flex-direction: column;
+            overflow-y: auto;
+            text-align: center;
+        }
+
+        .hero {
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .container {
+            flex-direction: row;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .features-section {
+            width: 100%;
+            max-width: 1000px;
+            margin-bottom: 50px;
+        }
+
+        .features-section h2 {
+            margin-bottom: 30px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .feature-card h3 {
+            color: #6C63FF;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Floating Background Shapes -->
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Tenant Management System</h1>
+        <p>A modern solution for managing properties, tenants, and payments.</p>
+    </div>
+
+    <!-- Portals -->
+    <div class="container">
+        <!-- ADMIN CARD -->
+        <div class="card">
+            <h2>Admin Portal</h2>
+            <p>Full control over listings, tenant records, and financial tracking.</p>
+            <button onclick="window.location.href='adminLogin.html'">Access Admin Dashboard</button>
+        </div>
+
+        <!-- TENANT CARD -->
+        <div class="card">
+            <h2>Tenant Portal</h2>
+            <p>View your room details, rent status, and payment history.</p>
+            <button onclick="window.location.href='tenantLogin.html'">Access Tenant Dashboard</button>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>👥 Tenant Management</h3>
+                <p>Register new tenants, view details, and manage lease terms efficiently.</p>
+            </div>
+            <div class="feature-card">
+                <h3>💳 Rent Tracking</h3>
+                <p>Record rent payments and view transaction history in real-time.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📊 Interactive Dashboard</h3>
+                <p>Visual statistics for occupancy, revenue, and pending payments.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔒 Secure Access</h3>
+                <p>Role-based authentication for Admins and Tenants.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

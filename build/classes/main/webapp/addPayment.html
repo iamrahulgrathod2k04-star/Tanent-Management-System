@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Add Payment</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Admin Panel</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="adminDashboard.html">Dashboard</a></li>
+      <li><a href="addTenant.html">Add Tenant</a></li>
+      <li><a href="viewTenants.html">View Tenants</a></li>
+      <li><a href="#" class="active">Add Payment</a></li>
+      <li><a href="viewPayments.html">Payment History</a></li>
+      <li><a href="logout" class="logout-btn">Logout</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <h1 class="header-title">Record Rent Payment</h1>
+
+    <div class="container" style="justify-content: flex-start;">
+      <div class="card" style="width: 100%; max-width: 500px; text-align: left;">
+
+        <form id="addPaymentForm">
+          <label>Tenant ID</label>
+          <input type="number" id="tenantId" placeholder="e.g. 101" required>
+
+          <label>Amount ($)</label>
+          <input type="number" id="amount" placeholder="500.00" required>
+
+          <label>Payment Date</label>
+          <input type="date" id="date" required>
+
+          <button type="button" onclick="addPayment()">Record Transaction</button>
+          <p id="msg" style="color:red; margin-top:10px;"></p>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/payment.js?v=2"></script>
+</body>
+
+</html>

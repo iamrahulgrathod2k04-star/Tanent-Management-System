@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>View Payments</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Admin Panel</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="adminDashboard.html">Dashboard</a></li>
+      <li><a href="addTenant.html">Add Tenant</a></li>
+      <li><a href="viewTenants.html">View Tenants</a></li>
+      <li><a href="#" class="active">Payment History</a></li>
+      <li><a href="logout" class="logout-btn">Logout</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <h1 class="header-title">Payment History</h1>
+
+    <div class="card" style="width: 100%; max-width: 100%; padding: 20px;">
+
+      <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+        <input id="tenantId" placeholder="Filter by Tenant ID" style="width: 200px;">
+        <button onclick="loadPayments()" style="width: 100px; margin-top: 10px;">Load</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Transaction ID</th>
+            <th>Amount</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="paymentRows">
+          <!-- Rows injected by JS -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="js/payment.js"></script>
+</body>
+
+</html>

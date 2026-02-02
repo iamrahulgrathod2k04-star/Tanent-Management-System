@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Admin Panel</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#" class="active">Dashboard</a></li>
+            <li><a href="addTenant.html">Add Tenant</a></li>
+            <li><a href="viewTenants.html">View Tenants</a></li>
+            <li><a href="viewPayments.html">Payments</a></li> <!-- Placeholder if exists -->
+            <li><a href="logout" class="logout-btn">Logout</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- Animated Background Shapes (Scoped to main content if needed or global) -->
+        <div class="shape shape-1" style="z-index: -1;"></div>
+        <div class="shape shape-2" style="z-index: -1;"></div>
+
+        <h1 class="header-title">Welcome Back, Admin</h1>
+
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Tenants</h3>
+                <div class="value">12</div>
+            </div>
+            <div class="stat-card">
+                <h3>Occupied Rooms</h3>
+                <div class="value">8</div>
+            </div>
+            <div class="stat-card">
+                <h3>Pending Rent</h3>
+                <div class="value" style="color: #ff6b81;">$1,200</div>
+            </div>
+            <div class="stat-card">
+                <h3>Total Revenue</h3>
+                <div class="value" style="color: #2ed573;">$15k</div>
+            </div>
+        </div>
+
+        <h2 style="margin-bottom: 20px; font-size: 20px;">Quick Actions</h2>
+
+        <!-- Quick Actions Grid -->
+        <div class="action-grid">
+            <a href="addTenant.html" class="action-card">
+                <h3>+ Add New Tenant</h3>
+                <p>Register a new tenant profile</p>
+            </a>
+            <a href="viewTenants.html" class="action-card">
+                <h3>+ Manage Tenants</h3>
+                <p>View, Edit, or Delete tenants</p>
+            </a>
+            <a href="addPayment.html" class="action-card">
+                <h3>+ Record Payment</h3>
+                <p>Log a rent transaction</p>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
